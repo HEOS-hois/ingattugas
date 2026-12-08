@@ -1,0 +1,25 @@
+[
+  {
+    "id_tugas": "d1a5fab0",
+    "nama": "membuat aplikasi",
+    "mata_kuliah": "DDP",
+    "tenggat": "2026-12-19",
+    "durasi": 120,
+    "selesai": true,
+    "jenis": "Individu",
+    "tanggal_selesai": "2026-12-08",
+    "exp_didapat": 100
+  },
+  {
+    "id_tugas": "1977d1d9",
+    "nama": "UIUX",
+    "mata_kuliah": "HTML",
+    "tenggat": "2026-12-11",
+    "durasi": 60,
+    "selesai": true,
+    "jenis": "Kelompok",
+    "tanggal_selesai": "2026-12-08",
+    "exp_didapat": 125,
+    "anggota": "-"
+  }
+]
